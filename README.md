@@ -4,7 +4,7 @@
 
 📌 **Wo:** [Uncle Toms, Arneckestr. 76, Dortmund, DE 44139](https://www.openstreetmap.org/node/6538598313)
 
-> Der Stammtisch findet aktuell leider nur dann statt, wenn sich wer zur Organisation bereit erklärt. Frage daher bitte vorher in der Telegram Gruppe oder per Mail nach. 
+> Eventuelle Änderungen kommen per Telegram, siehe unten. Oder frag uns gern direkt! :)
 
 ♿ Das Uncle Tom's ist leider nicht barrierefrei - es hat drei Stufen am Eingang und die Toiletten sind eine längere Treppe in den Keller hinunter. Falls du dir unsicher bist, ob die Location für dich geeignet ist, kontaktiere bitte die Orga. Uns ist das Thema barrierefreiheit bewusst und wir arbeiten im Rahmen unserer Kapazitäten bereits an einer Lösung. 
 
