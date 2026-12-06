@@ -71,12 +71,6 @@ Klicke auf folgenden Link, um unsere Mailadresse anzuzeigen: <a href="https://ma
 
 Du wirst auf mailhide.io umgeleitet. Dies dient dazu, unsere Mail-Adresse vor Spam zu schützen.
 
-## Polyamorer Erlebnisaustausch (PERLE) - Discord
-Der Polyamorer Erlebnisaustausch (PERLE) findet dreimal pro Jahr als Online-Veranstaltung statt. Der PERLE Discord Server bietet zudem die Möglichkeit, sich relativ einfach mit anderen Menschen zu vernetzen und auszutauschen.
-Weitere Informationen und Registrierung auf https://perle.live
-
-Zur Registrierung benötigst du ein Passwort, dass du bei der Stammtischleitung anfragen kannst.
-
 ## Andere Stammtische in der Region Nordrhein-Westfalen
 ... findest du auf [dieser Seite](/andere-stammtische)
 
